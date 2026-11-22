@@ -1,5 +1,9 @@
 # Journal des versions
 
+## 2.16.1 — 22 novembre 2026 (barre d'onglets collée en bas)
+- **iPhone : barre d'onglets collée au bord bas**, sur toute la largeur, au lieu de la pilule flottante (demande de Julien, 22/11/2026, pour toutes les applis maison ; socle 0.12.1). Le rail des PC ne change pas.
+- **Jamais essayé sur la vraie installation.**
+
 ## 2.16.0 — 20 novembre 2026 (fiche « Sillage » dans Connexion)
 - Sixième fiche « Connexion » : **Sillage** (maison, `cible="sillage"`). Lu : les années que les invités proposent sous leurs photos (« Pas la bonne année ? »), relues toutes les 15 minutes et sur « Relire », arrivées dans « Reçues des invités ». Écrit : « photo traitée » quand tu acceptes, corriges ou écartes (Sillage ferme ses avis), jamais en lecture seule. Le lien existait depuis la 2.13.0 sans fiche.
 - « Vérifier » : un GET `/externe/signalements` (jeton commun), rien de gardé ni confirmé. La lecture régulière de 15 minutes sert aussi d'essai (`SERVICES.noter`).

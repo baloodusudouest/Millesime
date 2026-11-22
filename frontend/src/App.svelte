@@ -120,13 +120,13 @@
   }
   .haut-securise { position: fixed; z-index: 25; top: 0; left: 0; right: 0; height: env(safe-area-inset-top); background: var(--color-verre); }
   .retour { margin-bottom: 0.6rem; font-size: 0.9rem; }
-  /* iPhone : pilule flottante, des icônes seules ; le nom de la section est le titre de l'écran */
+  /* iPhone : barre collée au bord bas, sur toute la largeur (2.16.1, 22/11/2026), des icônes seules ;
+     le nom de la section est le titre de l'écran */
   .onglets {
-    position: fixed; z-index: 20; left: 50%; transform: translateX(-50%);
-    bottom: calc(0.6rem + env(safe-area-inset-bottom)); display: flex; align-items: center; gap: 0.2rem;
-    padding: 0.35rem; border-radius: 9999px;
-    background: color-mix(in srgb, var(--color-verre) 82%, transparent); border: 1px solid var(--color-filet);
-    box-shadow: 0 10px 30px var(--color-ombre);
+    position: fixed; z-index: 20; left: 0; right: 0; bottom: 0;
+    display: flex; align-items: center; justify-content: space-around; gap: 0.2rem;
+    padding: 0.35rem 0.5rem calc(0.35rem + env(safe-area-inset-bottom));
+    background: color-mix(in srgb, var(--color-verre) 94%, transparent); border-top: 1px solid var(--color-filet);
     backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
   }
   .marque, .etat-pc { display: none; }
@@ -146,14 +146,15 @@
   }
   .onglet[aria-current='page'] .badge { box-shadow: 0 0 0 2px var(--color-etiquette); }
   @media (max-width: 899px) {
-    /* Dans Dater et À trancher, la pilule s'efface : rien entre le pouce et « Valider » */
+    /* Dans Dater et À trancher, la barre d'onglets s'efface : rien entre le pouce et « Valider » */
     .onglets.en-file { display: none; }
     .onglets.en-file ~ .contenu { padding-bottom: calc(1.5rem + env(safe-area-inset-bottom)); }
   }
   @media (min-width: 900px) {
     /* PC : rail latéral, avec les noms */
     .onglets {
-      top: 0; bottom: 0; left: 0; transform: none; width: 13rem; flex-direction: column; align-items: stretch; gap: 0.25rem;
+      top: 0; bottom: 0; left: 0; right: auto; transform: none; width: 13rem; flex-direction: column; align-items: stretch;
+      justify-content: flex-start; gap: 0.25rem;
       padding: 1.25rem 0.75rem; border-radius: 0; border: 0; border-right: 1px solid var(--color-filet);
       background: var(--color-verre); box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none;
     }
