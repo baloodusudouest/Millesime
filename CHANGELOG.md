@@ -2,6 +2,7 @@
 
 ## 2.16.3 — 28 novembre 2026 (FastAPI aligné sur le socle)
 - Dépendances alignées sur le socle (revue du 28/11/2026) : `fastapi==0.162.0` (au lieu de 0.115.6) et `uvicorn[standard]==0.54.0`.
+- CI (`.github/workflows/app.yml`) : plus de `uvicorn==0.32.1` figé à côté de `requirements-dev.txt` (il bloquait l'installation).
 - Suite de tests verte avec ces versions. Aucun changement de code. **Jamais essayé sur la vraie installation.**
 
 ## 2.16.2 — 23 novembre 2026 (listes déroulantes lisibles en sombre)

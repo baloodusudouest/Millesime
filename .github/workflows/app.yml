@@ -30,7 +30,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -r requirements-dev.txt uvicorn==0.32.1
+      - run: pip install -r requirements-dev.txt   # 2.16.3 : uvicorn vient de requirements.txt (plus de version figée ici)
       - run: python -m pytest -q tests/test_app.py
       - uses: actions/setup-node@v4
         with:
